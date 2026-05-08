@@ -1,0 +1,1860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hair District Beauty Salon & Spa | Wuse 2, Abuja</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:    #F5EFE4;
+    --cream2:   #EDE5D8;
+    --beige:    #D9CEC0;
+    --gold:     #C5A55A;
+    --gold2:    #DFC07A;
+    --gold3:    #F0DFA8;
+    --espresso: #1E1208;
+    --brown:    #3B2A1A;
+    --warm:     #6B5040;
+    --muted:    #9A8878;
+    --white:    #FDFAF6;
+    --border:   rgba(197,165,90,0.2);
+  }
+
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--espresso);
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar { width: 3px; }
+  ::-webkit-scrollbar-track { background: var(--cream); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 200;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3rem;
+    background: rgba(245,239,228,0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+  }
+
+  .nav-logo-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--espresso);
+    letter-spacing: 0.08em;
+    line-height: 1;
+  }
+
+  .nav-logo-sub {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.55rem;
+    color: var(--gold);
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-top: 3px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+    align-items: center;
+  }
+
+  .nav-links a {
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--warm);
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-book {
+    background: var(--espresso);
+    color: var(--gold3) !important;
+    padding: 0.55rem 1.4rem !important;
+    font-size: 0.72rem !important;
+    letter-spacing: 0.15em !important;
+    transition: all 0.3s !important;
+    border-radius: 0 !important;
+  }
+
+  .nav-book:hover {
+    background: var(--gold) !important;
+    color: var(--espresso) !important;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 72px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-left {
+    background: var(--espresso);
+    padding: 5rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Decorative gold lines */
+  .hero-left::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 1px; height: 100%;
+    background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+    opacity: 0.4;
+  }
+
+  .hero-deco {
+    position: absolute;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18rem;
+    font-weight: 300;
+    color: rgba(197,165,90,0.04);
+    line-height: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    letter-spacing: -0.05em;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    animation: fadeUp 1s ease both;
+  }
+
+  .hero-eyebrow-line {
+    width: 36px; height: 1px;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+
+  .hero-eyebrow span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 2rem;
+    animation: fadeUp 1s 0.1s ease both;
+    letter-spacing: 0.02em;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold2);
+  }
+
+  .hero-desc {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: rgba(253,250,246,0.6);
+    line-height: 1.85;
+    max-width: 380px;
+    margin-bottom: 3rem;
+    animation: fadeUp 1s 0.2s ease both;
+    letter-spacing: 0.03em;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    animation: fadeUp 1s 0.3s ease both;
+    flex-wrap: wrap;
+  }
+
+  .btn-gold {
+    background: var(--gold);
+    color: var(--espresso);
+    padding: 0.9rem 2.2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+
+  .btn-gold:hover {
+    background: var(--gold2);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(197,165,90,0.3);
+  }
+
+  .btn-ghost-light {
+    background: transparent;
+    color: rgba(253,250,246,0.7);
+    padding: 0.9rem 2.2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    border: 1px solid rgba(197,165,90,0.35);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+
+  .btn-ghost-light:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .hero-right {
+    background: var(--cream2);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+  }
+
+  /* Hero right visual - mimicking their warm salon aesthetic */
+  .hero-visual {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-visual-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(197,165,90,0.12) 0%, transparent 70%),
+      linear-gradient(180deg, var(--cream2) 0%, #DDD0BE 100%);
+  }
+
+  /* Decorative geometric shapes matching their gold aesthetic */
+  .hero-geo {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-circle-outer {
+    width: 380px; height: 380px;
+    border: 1px solid rgba(197,165,90,0.25);
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate 30s linear infinite;
+  }
+
+  .hero-circle-mid {
+    width: 280px; height: 280px;
+    border: 1px solid rgba(197,165,90,0.15);
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate 20s linear infinite reverse;
+  }
+
+  .hero-circle-inner {
+    width: 180px; height: 180px;
+    background: rgba(197,165,90,0.08);
+    border: 1px solid rgba(197,165,90,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.5rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-circle-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--brown);
+    line-height: 1.4;
+    font-weight: 400;
+  }
+
+  .hero-float-cards {
+    position: absolute;
+    bottom: 2rem; left: 0; right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0 2rem;
+    z-index: 3;
+  }
+
+  .hero-float-card {
+    background: rgba(253,250,246,0.9);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border);
+    padding: 0.8rem 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    flex: 1;
+  }
+
+  .hero-float-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+
+  .hero-float-card h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--espresso);
+    line-height: 1.1;
+  }
+
+  .hero-float-card span {
+    font-size: 0.68rem;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+    display: block;
+  }
+
+  /* ── TICKER ── */
+  .ticker {
+    background: var(--gold);
+    padding: 0.7rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .ticker-inner {
+    display: inline-block;
+    animation: marquee 25s linear infinite;
+  }
+
+  .ticker-inner span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    font-weight: 500;
+    color: var(--espresso);
+    letter-spacing: 0.1em;
+    padding: 0 2.5rem;
+  }
+
+  .ticker-dot { font-style: normal !important; opacity: 0.4; padding: 0 0.5rem !important; }
+
+  /* ── SECTIONS ── */
+  .section-pad { padding: 7rem 3rem; }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .eyebrow::before {
+    content: '';
+    width: 28px; height: 1px;
+    background: var(--gold);
+    display: block;
+  }
+
+  .eyebrow span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.78rem;
+    font-style: italic;
+    color: var(--gold);
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 300;
+    color: var(--espresso);
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+  }
+
+  .section-title em { font-style: italic; color: var(--gold); }
+
+  /* ── ABOUT ── */
+  .about {
+    background: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-left {
+    padding: 7rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .about-body {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 300;
+    color: var(--warm);
+    line-height: 1.9;
+    margin-top: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .about-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .about-value {
+    border-left: 1px solid var(--gold);
+    padding-left: 1.2rem;
+  }
+
+  .about-value h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--espresso);
+    margin-bottom: 0.3rem;
+  }
+
+  .about-value p {
+    font-size: 0.8rem;
+    color: var(--muted);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  .about-right {
+    background: var(--espresso);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 550px;
+  }
+
+  .about-right-visual {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-art {
+    width: 240px; height: 240px;
+    border: 1px solid rgba(197,165,90,0.25);
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-art-inner {
+    width: 160px; height: 160px;
+    background: rgba(197,165,90,0.06);
+    border: 1px solid rgba(197,165,90,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.3rem;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .about-art-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--gold2);
+    line-height: 1;
+  }
+
+  .about-art-label {
+    font-size: 0.62rem;
+    color: rgba(197,165,90,0.6);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .about-bottom {
+    background: rgba(197,165,90,0.08);
+    border-top: 1px solid rgba(197,165,90,0.15);
+    padding: 2rem;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+  }
+
+  .about-stat {
+    text-align: center;
+  }
+
+  .about-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--gold2);
+    display: block;
+    line-height: 1;
+  }
+
+  .about-stat-label {
+    font-size: 0.65rem;
+    color: rgba(253,250,246,0.4);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-top: 0.3rem;
+    display: block;
+  }
+
+  .about-stat-sep {
+    width: 1px;
+    background: rgba(197,165,90,0.15);
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    background: var(--cream);
+    padding: 7rem 3rem;
+  }
+
+  .services-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .services-intro {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-weight: 300;
+    color: var(--warm);
+    line-height: 1.8;
+    max-width: 340px;
+  }
+
+  .services-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .tab-btn {
+    background: none;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.3s;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    white-space: nowrap;
+  }
+
+  .tab-btn.active {
+    color: var(--espresso);
+    border-bottom-color: var(--gold);
+  }
+
+  .tab-btn:hover { color: var(--gold); }
+
+  .services-panel { display: none; }
+  .services-panel.active { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); }
+
+  .service-item {
+    background: var(--white);
+    padding: 2rem 1.8rem;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-item::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 1px;
+    background: var(--gold);
+    transition: width 0.4s ease;
+  }
+
+  .service-item:hover { background: var(--cream); }
+  .service-item:hover::after { width: 100%; }
+
+  .service-emoji { font-size: 1.5rem; margin-bottom: 1rem; display: block; }
+
+  .service-item h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--espresso);
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+  }
+
+  .service-item p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.7;
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+
+  .service-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  /* ── PACKAGES ── */
+  .packages {
+    background: var(--espresso);
+    padding: 7rem 3rem;
+  }
+
+  .packages .eyebrow::before { background: var(--gold); }
+  .packages .eyebrow span { color: var(--gold); }
+  .packages .section-title { color: var(--white); }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .package-card {
+    background: rgba(197,165,90,0.06);
+    border: 1px solid rgba(197,165,90,0.2);
+    padding: 2.5rem 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+  }
+
+  .package-card:hover {
+    background: rgba(197,165,90,0.1);
+    border-color: rgba(197,165,90,0.4);
+    transform: translateY(-3px);
+  }
+
+  .package-card.featured {
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+
+  .package-card.featured * { color: var(--espresso) !important; }
+  .package-card.featured .package-price { color: var(--espresso) !important; }
+
+  .package-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 1.2rem;
+    font-weight: 500;
+  }
+
+  .package-card.featured .package-tag { color: var(--brown) !important; }
+
+  .package-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: var(--white);
+    margin-bottom: 0.3rem;
+    line-height: 1.2;
+  }
+
+  .package-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--gold2);
+    display: block;
+    margin: 1rem 0 1.5rem;
+    line-height: 1;
+  }
+
+  .package-price small {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    font-weight: 300;
+  }
+
+  .package-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .package-features li {
+    font-size: 0.82rem;
+    color: rgba(253,250,246,0.7);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    line-height: 1.4;
+    font-weight: 300;
+  }
+
+  .package-features li::before {
+    content: '—';
+    color: var(--gold);
+    flex-shrink: 0;
+    font-size: 0.75rem;
+  }
+
+  .package-card.featured .package-features li { color: var(--espresso) !important; }
+  .package-card.featured .package-features li::before { color: var(--brown) !important; }
+
+  /* ── EXPERIENCE / WHY ── */
+  .experience {
+    background: var(--cream2);
+    padding: 7rem 3rem;
+  }
+
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--border);
+    margin-top: 4rem;
+  }
+
+  .exp-card {
+    background: var(--cream);
+    padding: 2.5rem 2rem;
+    transition: background 0.3s;
+  }
+
+  .exp-card:hover { background: var(--white); }
+
+  .exp-icon {
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    display: block;
+  }
+
+  .exp-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--espresso);
+    margin-bottom: 0.7rem;
+  }
+
+  .exp-card p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ── BOOKING CTA ── */
+  .book-cta {
+    background: var(--gold);
+    padding: 5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .book-cta::before {
+    content: 'HD';
+    position: absolute;
+    right: 3rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18rem;
+    font-weight: 300;
+    color: rgba(30,18,8,0.06);
+    line-height: 1;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  .book-cta-text h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 300;
+    color: var(--espresso);
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+  }
+
+  .book-cta-text p {
+    font-size: 0.9rem;
+    color: rgba(30,18,8,0.65);
+    font-weight: 300;
+    max-width: 360px;
+    line-height: 1.7;
+  }
+
+  .btn-espresso {
+    background: var(--espresso);
+    color: var(--gold3);
+    padding: 1rem 2.5rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+    position: relative;
+    z-index: 1;
+  }
+
+  .btn-espresso:hover {
+    background: var(--brown);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(30,18,8,0.25);
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    background: var(--white);
+    padding: 7rem 3rem;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .testimonial-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    position: relative;
+    transition: all 0.3s;
+  }
+
+  .testimonial-card::before {
+    content: '\201C';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    color: var(--gold);
+    opacity: 0.2;
+    position: absolute;
+    top: 0.5rem; left: 1.5rem;
+    line-height: 1;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 40px rgba(30,18,8,0.07);
+  }
+
+  .testimonial-stars {
+    display: flex;
+    gap: 0.2rem;
+    margin-bottom: 1rem;
+    color: var(--gold);
+    font-size: 0.85rem;
+  }
+
+  .testimonial-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--warm);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .t-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--cream);
+    flex-shrink: 0;
+  }
+
+  .t-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--espresso);
+    display: block;
+  }
+
+  .t-sub {
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    background: var(--espresso);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-info {
+    padding: 6rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .contact-info .eyebrow::before { background: var(--gold); }
+  .contact-info .eyebrow span { color: var(--gold); }
+  .contact-info .section-title { color: var(--white); }
+
+  .contact-details {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+  }
+
+  .contact-item {
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+  }
+
+  .contact-icon-box {
+    width: 42px; height: 42px;
+    min-width: 42px;
+    border: 1px solid rgba(197,165,90,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .c-label {
+    font-size: 0.65rem;
+    color: var(--gold);
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.3rem;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .c-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: rgba(253,250,246,0.85);
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  .c-value a { color: rgba(253,250,246,0.85); text-decoration: none; transition: color 0.2s; }
+  .c-value a:hover { color: var(--gold); }
+
+  .hours-list { display: flex; flex-direction: column; gap: 0.4rem; }
+
+  .hours-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: rgba(253,250,246,0.55);
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid rgba(197,165,90,0.08);
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .hours-row .open { color: var(--gold2); }
+
+  .contact-social {
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 1rem;
+  }
+
+  .social-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.7rem 1.2rem;
+    border: 1px solid rgba(197,165,90,0.25);
+    color: rgba(253,250,246,0.65);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.3s;
+  }
+
+  .social-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .contact-form-side {
+    background: var(--cream2);
+    padding: 6rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .contact-form-side h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: var(--espresso);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.02em;
+  }
+
+  .contact-form-side p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  .cfield { margin-bottom: 1rem; }
+
+  .cfield label {
+    display: block;
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+    font-weight: 400;
+  }
+
+  .cfield input,
+  .cfield textarea,
+  .cfield select {
+    width: 100%;
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 0.8rem 1rem;
+    color: var(--espresso);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 300;
+    outline: none;
+    transition: border-color 0.2s;
+    appearance: none;
+    border-radius: 0;
+  }
+
+  .cfield input:focus,
+  .cfield textarea:focus { border-color: var(--gold); }
+  .cfield textarea { height: 90px; resize: none; }
+  .cfield select option { background: white; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0D0903;
+    padding: 2.5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(197,165,90,0.12);
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-size: 0.72rem;
+    color: rgba(253,250,246,0.3);
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-copy {
+    font-size: 0.72rem;
+    color: rgba(253,250,246,0.2);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity:0; transform: translateY(20px); }
+    to   { opacity:1; transform: translateY(0); }
+  }
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    nav { padding: 0 1.5rem; }
+    .hero { grid-template-columns: 1fr; }
+    .hero-right { min-height: 400px; }
+    .hero-left { padding: 4rem 1.5rem; }
+    .about { grid-template-columns: 1fr; }
+    .about-left { padding: 5rem 1.5rem; }
+    .about-right { min-height: 300px; }
+    .services-panel.active, .packages-grid, .testimonials-grid { grid-template-columns: 1fr 1fr; }
+    .experience-grid { grid-template-columns: 1fr 1fr; }
+    .contact { grid-template-columns: 1fr; }
+    .contact-info, .contact-form-side { padding: 4rem 1.5rem; }
+    .section-pad, .services, .packages, .experience, .testimonials { padding: 5rem 1.5rem; }
+    .book-cta { padding: 4rem 1.5rem; }
+    footer { flex-direction: column; text-align: center; align-items: center; }
+    .services-top { flex-direction: column; align-items: flex-start; }
+  }
+
+  @media (max-width: 640px) {
+    .nav-links { display: none; }
+    .hero h1 { font-size: 2.8rem; }
+    .hero-float-cards { flex-direction: column; }
+    .services-panel.active, .packages-grid, .testimonials-grid, .experience-grid { grid-template-columns: 1fr; }
+    .about-values { grid-template-columns: 1fr; }
+    .hero-circle-outer { width: 260px; height: 260px; }
+    .hero-circle-mid { width: 190px; height: 190px; }
+    .about-bottom { flex-wrap: wrap; gap: 1.5rem; }
+    .hero-actions { flex-direction: column; }
+    .btn-gold, .btn-ghost-light { text-align: center; }
+    .book-cta { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">
+    <span class="nav-logo-main">Hair District</span>
+    <span class="nav-logo-sub">Beauty Salon & Spa · Abuja</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#contact">Find Us</a></li>
+    <li><a href="https://www.fresha.com/a/hair-district-beauty-salon-spa-abuja-meerahs-surple-cube-mall-1248-aminu-kano-crescent-yp95vdfu" target="_blank" class="nav-book">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-deco">HD</div>
+
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span>Wuse 2, Abuja · Open 24 Hours</span>
+    </div>
+
+    <h1>
+      Fabulous<br>
+      <em>As Your</em><br>
+      Hair.
+    </h1>
+
+    <p class="hero-desc">
+      Abuja's deluxe all-in-one relaxing beauty lounge. From hair to nails, spa to bridal — we offer everything your beauty deserves, under one beautiful roof.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://www.fresha.com/a/hair-district-beauty-salon-spa-abuja-meerahs-surple-cube-mall-1248-aminu-kano-crescent-yp95vdfu" target="_blank" class="btn-gold">Book Appointment</a>
+      <a href="#services" class="btn-ghost-light">Explore Services</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-visual">
+      <div class="hero-visual-bg"></div>
+      <div class="hero-geo">
+        <div class="hero-circle-outer"></div>
+        <div class="hero-circle-mid"></div>
+        <div class="hero-circle-inner">
+          <p class="hero-circle-text">"Tranquil retreat for the modern woman"</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-float-cards">
+      <div class="hero-float-card">
+        <div class="hero-float-icon">⭐</div>
+        <div>
+          <h5>4.6 Google Rating</h5>
+          <span>Topnotch service & ambience</span>
+        </div>
+      </div>
+      <div class="hero-float-card">
+        <div class="hero-float-icon">✨</div>
+        <div>
+          <h5>341 Services</h5>
+          <span>Hair · Spa · Nails · Bridal</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>Hair Treatment</span><span class="ticker-dot">◆</span>
+    <span>Bridal Styling</span><span class="ticker-dot">◆</span>
+    <span>Spa & Massage</span><span class="ticker-dot">◆</span>
+    <span>Braiding & Locs</span><span class="ticker-dot">◆</span>
+    <span>Nails & Pedicure</span><span class="ticker-dot">◆</span>
+    <span>Barbershop</span><span class="ticker-dot">◆</span>
+    <span>Facials</span><span class="ticker-dot">◆</span>
+    <span>Make-Up</span><span class="ticker-dot">◆</span>
+    <span>Piercing</span><span class="ticker-dot">◆</span>
+    <span>Open 24 Hours</span><span class="ticker-dot">◆</span>
+    <span>Hair Treatment</span><span class="ticker-dot">◆</span>
+    <span>Bridal Styling</span><span class="ticker-dot">◆</span>
+    <span>Spa & Massage</span><span class="ticker-dot">◆</span>
+    <span>Braiding & Locs</span><span class="ticker-dot">◆</span>
+    <span>Nails & Pedicure</span><span class="ticker-dot">◆</span>
+    <span>Barbershop</span><span class="ticker-dot">◆</span>
+    <span>Facials</span><span class="ticker-dot">◆</span>
+    <span>Make-Up</span><span class="ticker-dot">◆</span>
+    <span>Piercing</span><span class="ticker-dot">◆</span>
+    <span>Open 24 Hours</span><span class="ticker-dot">◆</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-left">
+    <div class="eyebrow"><span>About Us</span></div>
+    <h2 class="section-title">Your <em>Tranquil</em><br>Beauty Retreat</h2>
+    <p class="about-body">
+      Hair District Beauty Salon & Spa is Abuja's deluxe all-in-one beauty lounge, nestled on the 2nd floor of Meerahs Surple Cube Mall, Wuse 2. We are a sanctuary of style and relaxation — where every visit is designed to leave you refreshed, radiant, and completely revitalised.
+      <br><br>
+      From precision haircuts and creative braiding to rejuvenating spa treatments and flawless bridal styling, we bring together exceptional artistry and a soothing atmosphere that makes you feel at home the moment you walk in.
+    </p>
+    <div class="about-values">
+      <div class="about-value">
+        <h4>Luxury Experience</h4>
+        <p>A beautifully designed space that elevates every treatment into a personal ritual.</p>
+      </div>
+      <div class="about-value">
+        <h4>Skilled Team</h4>
+        <p>Courteous, professional stylists and therapists dedicated to your satisfaction.</p>
+      </div>
+      <div class="about-value">
+        <h4>All-Inclusive</h4>
+        <p>Hair, nails, spa, barbershop, bridal — everything in one relaxing location.</p>
+      </div>
+      <div class="about-value">
+        <h4>Always Open</h4>
+        <p>Available 24 hours, because beauty and wellness have no schedule.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-right">
+    <div class="about-right-visual">
+      <div class="about-art">
+        <div class="about-art-inner">
+          <span class="about-art-num">341</span>
+          <span class="about-art-label">Services</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-bottom">
+      <div class="about-stat">
+        <span class="about-stat-num">4.6★</span>
+        <span class="about-stat-label">Google Rating</span>
+      </div>
+      <div class="about-stat-sep"></div>
+      <div class="about-stat">
+        <span class="about-stat-num">24/7</span>
+        <span class="about-stat-label">Always Open</span>
+      </div>
+      <div class="about-stat-sep"></div>
+      <div class="about-stat">
+        <span class="about-stat-num">5.0★</span>
+        <span class="about-stat-label">Fresha Rating</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-top">
+    <div>
+      <div class="eyebrow"><span>What We Offer</span></div>
+      <h2 class="section-title">Our <em>Services</em></h2>
+    </div>
+    <p class="services-intro">
+      341 services across every beauty and wellness category — tailored to every client, every occasion, every mood.
+    </p>
+  </div>
+
+  <div class="services-tabs">
+    <button class="tab-btn active" onclick="showTab('hair', this)">Hair</button>
+    <button class="tab-btn" onclick="showTab('spa', this)">Spa & Wellness</button>
+    <button class="tab-btn" onclick="showTab('nails', this)">Nails & Beauty</button>
+    <button class="tab-btn" onclick="showTab('bridal', this)">Bridal</button>
+    <button class="tab-btn" onclick="showTab('more', this)">More</button>
+  </div>
+
+  <div class="services-panel active" id="panel-hair">
+    <div class="service-item">
+      <span class="service-emoji">💆‍♀️</span>
+      <h3>Hair Treatment Plans</h3>
+      <p>Personalised treatment programmes for hair restoration, strengthening, and growth.</p>
+      <span class="service-price">From ₦15,000</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🧴</span>
+      <h3>Wash & Blow Dry</h3>
+      <p>Professional wash, conditioning treatment, and blow dry using premium products.</p>
+      <span class="service-price">From ₦15,000</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🪮</span>
+      <h3>HD Braiding Services</h3>
+      <p>Box braids, cornrows, knotless braids, faux locs — all styles expertly crafted.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🌀</span>
+      <h3>Dreadlocs</h3>
+      <p>New loc installations, retwisting, and loc maintenance by trained specialists.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">✂️</span>
+      <h3>HD Barbering</h3>
+      <p>Precision cuts, fades, shaves, and grooming in our dedicated barbershop section.</p>
+      <span class="service-price">From ₦5,000</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">👦</span>
+      <h3>Children's Hair</h3>
+      <p>Gentle, specialist hair care services for kids — a relaxing experience for little ones.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+  </div>
+
+  <div class="services-panel" id="panel-spa">
+    <div class="service-item">
+      <span class="service-emoji">💆</span>
+      <h3>Deep Tissue Massage</h3>
+      <p>Intensive therapeutic massage targeting deep muscle tension and chronic pain.</p>
+      <span class="service-price">From ₦40,000</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🌿</span>
+      <h3>HD Facials</h3>
+      <p>Tailored facial treatments for cleansing, hydration, brightening, and anti-ageing.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🧖‍♀️</span>
+      <h3>Body Care Treatments</h3>
+      <p>Full body scrubs, wraps, and hydration treatments for total skin renewal.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🍯</span>
+      <h3>Halawa (Sugar Wax)</h3>
+      <p>Natural sugar wax hair removal — gentle on skin, effective on hair.</p>
+      <span class="service-price">From ₦7,000</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">💊</span>
+      <h3>HD Med Services</h3>
+      <p>Medical-grade aesthetic treatments and skin procedures by trained professionals.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🏷️</span>
+      <h3>Skin Tag Removal</h3>
+      <p>Safe and effective skin tag removal performed by trained beauty professionals.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+  </div>
+
+  <div class="services-panel" id="panel-nails">
+    <div class="service-item">
+      <span class="service-emoji">💅</span>
+      <h3>HD Nail Service</h3>
+      <p>Acrylics, gel nails, nail art, and extensions — all styles, all finishes.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🦶</span>
+      <h3>Pedicure & Manicure</h3>
+      <p>Relaxing, professional mani-pedis using premium products for perfectly polished hands and feet.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">👁️</span>
+      <h3>Lash & Brow Services</h3>
+      <p>Lash extensions, lash lifts, brow shaping, tinting, and lamination.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🎨</span>
+      <h3>Make-Up Service</h3>
+      <p>Flawless full make-up application for everyday glam, events, and special occasions.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🔴</span>
+      <h3>Henna Services</h3>
+      <p>Traditional red henna, black henna, and synthetic henna artistry.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">💍</span>
+      <h3>Piercing</h3>
+      <p>Safe, sterile ear and body piercing by trained professionals.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+  </div>
+
+  <div class="services-panel" id="panel-bridal">
+    <div class="service-item">
+      <span class="service-emoji">👰</span>
+      <h3>HD Bridal Package</h3>
+      <p>All-inclusive bridal beauty package covering hair, make-up, nails, and spa prep for your big day.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">💑</span>
+      <h3>Couple Spree</h3>
+      <p>A romantic dual pampering session for couples — spa, grooming, and relaxation together.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">👩‍👧</span>
+      <h3>Mother & Daughter</h3>
+      <p>A shared beauty experience for mothers and daughters — a bonding treat for any occasion.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">👨‍👦</span>
+      <h3>Father & Son</h3>
+      <p>Matching grooming and styling sessions for father and son duos.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">💕</span>
+      <h3>Best Friend Package</h3>
+      <p>Bring your bestie and enjoy a full pampering session designed for two.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🤱</span>
+      <h3>Premium Mum Time-Out</h3>
+      <p>A dedicated pampering package for mothers who deserve a full day of care and relaxation.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+  </div>
+
+  <div class="services-panel" id="panel-more">
+    <div class="service-item">
+      <span class="service-emoji">👑</span>
+      <h3>HD King's Package</h3>
+      <p>The ultimate luxury male grooming and spa package — fit for royalty.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🌸</span>
+      <h3>HD Queen's Package</h3>
+      <p>Head-to-toe female luxury package — the full royal treatment.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🧸</span>
+      <h3>Hair Treatment for Kids</h3>
+      <p>Gentle, specialist hair treatments tailored for children of all ages.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🧴</span>
+      <h3>Product Sales</h3>
+      <p>Take your favourite salon-quality products home for your personal hair and skin care routine.</p>
+      <span class="service-price">Various prices</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">🌀</span>
+      <h3>HD Texturizing</h3>
+      <p>Professional texturizing services to enhance, define, and transform your natural hair.</p>
+      <span class="service-price">On consultation</span>
+    </div>
+    <div class="service-item">
+      <span class="service-emoji">📋</span>
+      <h3>Walk-Ins Welcome</h3>
+      <p>No appointment? No problem. We welcome walk-ins. Booking is recommended for priority service.</p>
+      <span class="service-price">Call 07011422358</span>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages" id="packages">
+  <div class="eyebrow"><span>Spa Packages</span></div>
+  <h2 class="section-title">Choose Your <em>Experience</em></h2>
+
+  <div class="packages-grid">
+    <div class="package-card">
+      <span class="package-tag">Economy</span>
+      <h3 class="package-name">Economy<br>Package</h3>
+      <span class="package-price">On<br><small>Consultation</small></span>
+      <ul class="package-features">
+        <li>Selected spa services</li>
+        <li>Relaxing atmosphere</li>
+        <li>Professional therapists</li>
+        <li>Personalised care</li>
+      </ul>
+      <a href="tel:07011422358" class="btn-gold" style="font-size:0.72rem;letter-spacing:0.15em;display:block;text-align:center;">Enquire Now</a>
+    </div>
+
+    <div class="package-card featured">
+      <span class="package-tag">Most Popular</span>
+      <h3 class="package-name">Silver<br>Package</h3>
+      <span class="package-price">From ₦52,250<br><small>3 services · 2hr 20min</small></span>
+      <ul class="package-features">
+        <li>3 combined spa services</li>
+        <li>Save up to 5% on standard price</li>
+        <li>Priority booking</li>
+        <li>Premium therapist</li>
+        <li>Complimentary refreshments</li>
+      </ul>
+      <a href="https://www.fresha.com/a/hair-district-beauty-salon-spa-abuja-meerahs-surple-cube-mall-1248-aminu-kano-crescent-yp95vdfu" target="_blank" class="btn-espresso" style="font-size:0.72rem;letter-spacing:0.15em;display:block;text-align:center;">Book Now</a>
+    </div>
+
+    <div class="package-card">
+      <span class="package-tag">Ultimate</span>
+      <h3 class="package-name">Queen's &<br>King's Package</h3>
+      <span class="package-price">On<br><small>Consultation</small></span>
+      <ul class="package-features">
+        <li>Full head-to-toe treatment</li>
+        <li>Hair, skin, nails & spa</li>
+        <li>Dedicated personal stylist</li>
+        <li>Private lounge experience</li>
+        <li>Premium products only</li>
+      </ul>
+      <a href="tel:07011422358" class="btn-gold" style="font-size:0.72rem;letter-spacing:0.15em;display:block;text-align:center;">Enquire Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="experience">
+  <div class="eyebrow"><span>The HD Experience</span></div>
+  <h2 class="section-title">Why Clients <em>Love</em> Us</h2>
+
+  <div class="experience-grid">
+    <div class="exp-card">
+      <span class="exp-icon">✨</span>
+      <h3>Stunning Ambience</h3>
+      <p>Beautifully designed interiors that create a genuinely luxurious atmosphere from the moment you arrive.</p>
+    </div>
+    <div class="exp-card">
+      <span class="exp-icon">🏅</span>
+      <h3>Professional Team</h3>
+      <p>Courteous, trained specialists across every discipline — from styling to massage to aesthetics.</p>
+    </div>
+    <div class="exp-card">
+      <span class="exp-icon">🕐</span>
+      <h3>Open 24 Hours</h3>
+      <p>Because life doesn't keep office hours. We're here whenever you need us — day or night.</p>
+    </div>
+    <div class="exp-card">
+      <span class="exp-icon">🛡️</span>
+      <h3>Clean & Safe</h3>
+      <p>Immaculate hygiene standards maintained across all treatment areas and tools at all times.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<div class="book-cta">
+  <div class="book-cta-text">
+    <h2>Ready to feel<br>fabulous?</h2>
+    <p>Book your appointment online through Fresha or call us directly. Walk-ins are welcome anytime.</p>
+  </div>
+  <div style="display:flex;gap:1rem;flex-wrap:wrap;position:relative;z-index:1;">
+    <a href="https://www.fresha.com/a/hair-district-beauty-salon-spa-abuja-meerahs-surple-cube-mall-1248-aminu-kano-crescent-yp95vdfu" target="_blank" class="btn-espresso">Book via Fresha</a>
+    <a href="tel:07011422358" class="btn-espresso" style="background:var(--brown);">Call 07011422358</a>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="eyebrow"><span>Client Love</span></div>
+  <h2 class="section-title">What They're <em>Saying</em></h2>
+
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Their service is topnotch 🤩💯 The ambience is absolutely beautiful. I felt so relaxed and completely taken care of from start to finish. Will definitely be back."</p>
+      <div class="testimonial-author">
+        <div class="t-avatar" style="background:var(--gold);">AM</div>
+        <div>
+          <span class="t-name">Amaka M.</span>
+          <span class="t-sub">Google Review · Abuja</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Great, very clean environment. Staff are courteous and professional. The masseuse was exceptional — one of the best massages I've had in Abuja. Highly recommend."</p>
+      <div class="testimonial-author">
+        <div class="t-avatar" style="background:var(--brown);">MM</div>
+        <div>
+          <span class="t-name">Mariam M.</span>
+          <span class="t-sub">Fresha Review · April 2025</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"I came for my bridal prep and left feeling like an absolute queen. The team handled everything — hair, nails, facial — with such care and professionalism. Perfect day."</p>
+      <div class="testimonial-author">
+        <div class="t-avatar" style="background:var(--warm);">FK</div>
+        <div>
+          <span class="t-name">Fatima K.</span>
+          <span class="t-sub">Bridal Client · Wuse 2</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-info">
+    <div class="eyebrow"><span>Find Us</span></div>
+    <h2 class="section-title">Visit <em>Hair District</em></h2>
+
+    <div class="contact-details">
+      <div class="contact-item">
+        <div class="contact-icon-box">📍</div>
+        <div>
+          <span class="c-label">Location</span>
+          <p class="c-value">2nd Floor, Meerahs Surple Cube Mall<br>1248 Aminu Kano Crescent, Wuse 2<br>Abuja, FCT 904101 <em style="opacity:0.5;font-size:0.8rem;">(Same building as Gemini Lounge)</em></p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon-box">📞</div>
+        <div>
+          <span class="c-label">Phone</span>
+          <p class="c-value"><a href="tel:07011422358">07011422358</a></p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon-box">🕐</div>
+        <div>
+          <span class="c-label">Opening Hours</span>
+          <div class="hours-list">
+            <div class="hours-row"><span>Monday – Saturday</span><span class="open">9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span class="open">12:00 PM – 8:00 PM</span></div>
+            <div class="hours-row"><span>Emergency / Late</span><span class="open">Available 24hrs</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-social">
+      <a href="https://www.instagram.com/hairdistrictng" target="_blank" class="social-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        @hairdistrictng
+      </a>
+      <a href="https://www.fresha.com/a/hair-district-beauty-salon-spa-abuja-meerahs-surple-cube-mall-1248-aminu-kano-crescent-yp95vdfu" target="_blank" class="social-btn">
+        📅 Book on Fresha
+      </a>
+    </div>
+  </div>
+
+  <div class="contact-form-side">
+    <h3>Make an Enquiry</h3>
+    <p>Send us a message and we'll get back to you to confirm your appointment or answer any questions.</p>
+
+    <div class="cfield">
+      <label>Full Name</label>
+      <input type="text" placeholder="Your name">
+    </div>
+    <div class="cfield">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="Your WhatsApp or phone number">
+    </div>
+    <div class="cfield">
+      <label>Service of Interest</label>
+      <select>
+        <option value="" disabled selected>Select a service</option>
+        <option>Hair Treatment</option>
+        <option>Braiding & Styling</option>
+        <option>Spa & Massage</option>
+        <option>Nails & Pedicure</option>
+        <option>Bridal Package</option>
+        <option>Make-Up</option>
+        <option>Barbering</option>
+        <option>Couples / Group Package</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="cfield">
+      <label>Message</label>
+      <textarea placeholder="Any specific requests or questions?"></textarea>
+    </div>
+    <button class="btn-gold" style="width:100%;text-align:center;font-size:0.72rem;letter-spacing:0.18em;" onclick="sendEnquiry()">Send Enquiry</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Hair District Beauty Salon & Spa</span>
+  <ul class="footer-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="https://www.instagram.com/hairdistrictng" target="_blank">Instagram</a></li>
+    <li><a href="#contact">Find Us</a></li>
+  </ul>
+  <p class="footer-copy">© 2026 Hair District Beauty Salon & Spa · Wuse 2, Abuja</p>
+</footer>
+
+<script>
+  // Tab switcher
+  function showTab(id, btn) {
+    document.querySelectorAll('.services-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('panel-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  // Enquiry form - open WhatsApp
+  function sendEnquiry() {
+    const name = document.querySelector('.contact-form-side input[type="text"]').value.trim();
+    const phone = document.querySelector('.contact-form-side input[type="tel"]').value.trim();
+    const service = document.querySelector('.contact-form-side select').value;
+    const msg = document.querySelector('.contact-form-side textarea').value.trim();
+    if (!name) { alert('Please enter your name.'); return; }
+    const text = `Hello Hair District! 👋\n\nName: ${name}\nPhone: ${phone || 'Not provided'}\nService: ${service || 'Not selected'}\nMessage: ${msg || 'Booking enquiry'}`;
+    window.open(`https://wa.me/2347011422358?text=${encodeURIComponent(text)}`, '_blank');
+  }
+</script>
+</body>
+</html>
